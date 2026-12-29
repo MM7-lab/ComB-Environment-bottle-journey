@@ -69,4 +69,109 @@ Internal cut-paper layer shadows ONLY inside the character. ZERO drop shadows, Z
 Background MUST be 100% solid flat pure digital #FF00FF magenta everywhere — completely uniform flat #FF00FF with no paper grain on the background, no gradient, no grid lines, no vignette. Do not use magenta or purple-pink anywhere on the character.
 ```
 
+## `art/raw/item-box.png`
+
+- 日期：2026-12-29
+- 次數：1 次
+- 參考圖：`art/raw/items.png`（風格參考，單件替換飯盒）
+- 比例：`1:1`（1024×1024）→ `process_art.py` 單件替換產出 `art/item-box.webp`（373×384，17 KB，無「留意」警告）
+- Prompt：
+
+```
+Handmade layered paper-cut theatre illustration for primary school children. Cut coloured paper with subtle paper grain, thin pale paper edges, soft shadows between layers, light from the upper left. Warm, friendly, clean shapes, easy to read from the back of a classroom. No text, no letters, no logos, no brands, no people.
+
+One single paper-cut game piece in the exact same handmade craft paper style, paper grain, and dark navy #1C2F5E cut-paper outline thickness as the attached item sheet (draw ONLY this ONE single object — do NOT draw any other items from the reference sheet):
+An OPEN white/cream foam clamshell takeaway lunch box in three-quarter view, with its hinged lid standing wide open at the back, revealing the hollow food compartment inside with a small clump of leftover white rice grains and a light warm-brown soy sauce stain inside. It must unmistakably read at a glance as an opened used disposable takeaway lunch box, NOT a closed envelope or letter.
+Bold silhouette, crisp dark navy #1C2F5E cut-paper outer outline around the whole piece so it stands out clearly on green, grey, and teal backgrounds. No face, no cutlery, no chopsticks.
+Centred in the 1:1 square with generous empty margin (at least 15% on all four sides).
+Internal layered paper shadows ONLY inside the lunch box. ZERO drop shadows, ZERO glow, ZERO soft edges cast onto the background.
+Background MUST be 100% solid flat pure digital #FF00FF magenta everywhere — completely uniform flat #FF00FF with no paper grain on the background, no gradient, no grid lines, no vignette. Do not use magenta or purple-pink anywhere in the object.
+```
+
+## `art/raw/end-win.png`
+
+- 日期：2026-12-29
+- 次數：1 次
+- 參考圖：`art/raw/plate.png`＋`art/raw/hero.png`
+- 比例：`16:9`（1344×756）→ `process_art.py` 中間裁成 `21:9` `art/end-win.webp`（1200×514，36 KB）
+- Prompt：
+
+```
+Handmade layered paper-cut theatre illustration for primary school children. Cut coloured paper with subtle paper grain, thin pale paper edges, soft shadows between layers, light from the upper left. Warm, friendly, clean shapes, easy to read from the back of a classroom. No text, no letters, no logos, no brands, no people.
+
+Create a joyful wide panoramic paper-cut diorama ending scene in the EXACT same handmade craft paper style, colour palette, and seaside city world as the FIRST attached image (the cross-section Hong Kong style seaside city), featuring the EXACT same plastic water bottle character design from the SECOND attached image (pale ice-blue paper body, dark navy #1C2F5E paper outline, vertical white highlight strip, bright orange horizontal label with simple dark navy dot eyes and smiling mouth, thin curved dark navy arms).
+Scene: The same seaside city — sparkling clean, bright, and sunny. Green grassy hillside with cut-paper trees on the left, clean colourful pastel residential towers in the background, and sparkling clear layered teal-blue sea on the right with a few cheerful little cut-paper fish swimming happily underwater. Bright sunny sky with soft white cut-paper clouds and pale yellow sun. Zero litter anywhere.
+Centre hero focus: Positioned right in the centre of the frame on the green hillside, the bottle character stands proudly and happily with its smiling face and raised cheerful navy arms — now creatively REUSED as a cute little vase! Its bright orange bottle cap is off (resting neatly on the grass beside its feet) and ONE cheerful bright yellow-and-white cut-paper flower with green leaves stands blooming out of its open bottle neck.
+CRITICAL FRAMING FOR 21:9 CROP: This 16:9 image will be center-cropped horizontally to 21:9 (top 12% and bottom 12% will be trimmed off). Keep the ENTIRE bottle character, the top of the flower, the city skyline, and the fish comfortably inside the middle 65% vertical band of the image! Leave extra clean blue sky in the top 18% and extra deep layered paper soil/sea in the bottom 18%, with no important details near any of the four edges. Fill the entire 16:9 frame edge to edge with no borders.
+```
+
+## `art/raw/end-sea.png`
+
+- 日期：2026-12-29
+- 次數：1 次
+- 參考圖：`art/raw/plate.png`＋`art/raw/hero.png`
+- 比例：`16:9`（1344×756）→ `process_art.py` 中間裁成 `21:9` `art/end-sea.webp`（1200×514，43 KB）
+- Prompt：
+
+```
+Handmade layered paper-cut theatre illustration for primary school children. Cut coloured paper with subtle paper grain, thin pale paper edges, soft shadows between layers, light from the upper left. Warm, friendly, clean shapes, easy to read from the back of a classroom. No text, no letters, no logos, no brands, no people.
+
+Create a poignant but child-friendly (not scary) wide panoramic paper-cut diorama ending scene in the EXACT same handmade craft paper style and seaside world as the FIRST attached image, featuring the EXACT same plastic water bottle character design from the SECOND attached image (pale ice-blue paper body, dark navy #1C2F5E paper outline, vertical white highlight strip, bright orange cap on top, bright orange horizontal label with simple dark navy dot eyes and worried frowning mouth, thin dark navy arms lowered/drooping).
+Scene: Close wide view of the same layered teal-blue cut-paper sea (with the distant colourful pastel seaside city skyline visible softly along the upper-left horizon). The sea surface and water layers are crowded with floating cut-paper rubbish: scattered tilted plastic bottles, floating coral-pink plastic bags, and open white takeaway lunch boxes bobbing among the layered paper waves.
+Centre hero focus: Right in the centre of the frame, the worried bottle character (wearing its orange cap, frowning sadly with arms lowered, matching the right-side character of the second reference) floats tilted among the sea waves and rubbish. Nearby on the right side of the water, one gentle friendly layered cut-paper green sea turtle swims peacefully through the water, completely unharmed and healthy (NOT injured, NOT tangled, NOT trapped — simply swimming nearby amid the litter so primary school children understand ocean pollution without being frightened).
+CRITICAL FRAMING FOR 21:9 CROP: This 16:9 image will be center-cropped horizontally to 21:9 (top 12% and bottom 12% will be trimmed off). Keep the ENTIRE bottle character, the sea turtle, the floating rubbish, and the waterline comfortably inside the middle 65% vertical band of the image! Leave extra sky in the top 18% and extra deep dark-teal paper ocean waves in the bottom 18%, with no important details near any of the four edges. Fill the entire 16:9 frame edge to edge with no borders.
+```
+
+## `art/raw/end-land.png`
+
+- 日期：2026-12-29
+- 次數：1 次
+- 參考圖：`art/raw/plate.png`＋`art/raw/hero.png`
+- 比例：`16:9`（1344×756）→ `process_art.py` 中間裁成 `21:9` `art/end-land.webp`（1200×514，38 KB）
+- Prompt：
+
+```
+Handmade layered paper-cut theatre illustration for primary school children. Cut coloured paper with subtle paper grain, thin pale paper edges, soft shadows between layers, light from the upper left. Warm, friendly, clean shapes, easy to read from the back of a classroom. No text, no letters, no logos, no brands, no people.
+
+Create a poignant but child-friendly (not scary) wide panoramic paper-cut diorama ending scene in the EXACT same handmade craft paper style and cross-section hillside world as the FIRST attached image, featuring the EXACT same plastic water bottle character design from the SECOND attached image (pale ice-blue paper body, dark navy #1C2F5E paper outline, vertical white highlight strip, bright orange cap on top, bright orange horizontal label with simple dark navy dot eyes and worried frowning mouth, thin dark navy arms lowered/drooping).
+Scene: Cross-section view of the same hillside from the first reference (with the colourful pastel seaside city skyline visible in the distance on the right). On the hillside grass near the centre-right, several discarded old dark-navy and orange batteries lie tilted on the ground, leaking dull olive-green and dark brownish stain shapes that seep downward through the layered cut-paper soil strata underneath. Nearby cut-paper plants, grass tufts, and small hillside trees are drooping and wilting in faded yellowish-brown tones around the batteries.
+Centre hero focus: Standing on the hillside near the centre of the frame (slightly left of the leaking batteries), the worried bottle character (exact design from the right side of the second reference: frowning mouth, lowered dark navy arms, orange cap) looks on sadly at the stained soil, leaking batteries, and wilting plants.
+CRITICAL FRAMING FOR 21:9 CROP: This 16:9 image will be center-cropped horizontally to 21:9 (top 12% and bottom 12% will be trimmed off). Keep the ENTIRE bottle character, the wilting plants, the leaking batteries, and the stained underground soil layers comfortably inside the middle 65% vertical band of the image! Leave extra muted daytime sky in the top 18% and extra deep brown layered paper soil in the bottom 18%, with no important details near any of the four edges. Fill the entire 16:9 frame edge to edge with no borders.
+```
+
+## `art/raw/end-air.png`
+
+- 日期：2026-12-29
+- 次數：1 次
+- 參考圖：`art/raw/plate.png`＋`art/raw/hero.png`
+- 比例：`16:9`（1344×756）→ `process_art.py` 中間裁成 `21:9` `art/end-air.webp`（1200×514，43 KB）
+- Prompt：
+
+```
+Handmade layered paper-cut theatre illustration for primary school children. Cut coloured paper with subtle paper grain, thin pale paper edges, soft shadows between layers, light from the upper left. Warm, friendly, clean shapes, easy to read from the back of a classroom. No text, no letters, no logos, no brands, no people.
+
+Create a poignant but child-friendly (not scary) wide panoramic paper-cut diorama ending scene in the EXACT same handmade craft paper style and seaside city world as the FIRST attached image, featuring the EXACT same plastic water bottle character design from the SECOND attached image (pale ice-blue paper body, dark navy #1C2F5E paper outline, vertical white highlight strip, bright orange cap on top, bright orange horizontal label with simple dark navy dot eyes, thin dark navy arms).
+Scene: The same colourful pastel seaside residential towers, brown sawtooth factory, and street from the first reference, now blanketed under thick, heavy, overlapping layers of billowing grey and charcoal-grey cut-paper smog clouds. The pastel city towers are dimly and barely visible peeking behind the dense layered grey paper haze, and the sky is muted hazy grey-beige instead of bright blue. No people, no cars.
+Centre hero focus: Standing prominently right in the centre foreground on the street/hill edge, the worried bottle character (exact same pale ice-blue paper bottle body, dark navy outline, vertical white highlight, bright orange cap, bright orange horizontal label with worried round dark navy eyes) lifts both of its thin dark navy arms up in front of its orange label to cover its mouth against the thick grey smog.
+CRITICAL FRAMING FOR 21:9 CROP: This 16:9 image will be center-cropped horizontally to 21:9 (top 12% and bottom 12% will be trimmed off). Keep the ENTIRE bottle character (from the top of its orange cap to its base) and the smog-covered city silhouettes comfortably inside the middle 65% vertical band of the image! Leave extra layered grey smoggy sky in the top 18% and extra street/layered brown soil in the bottom 18%, with no important details near any of the four edges. Fill the entire 16:9 frame edge to edge with no borders.
+```
+
+## `art/raw/end-fill.png`
+
+- 日期：2026-12-29
+- 次數：1 次
+- 參考圖：`art/raw/plate.png`＋`art/raw/hero.png`
+- 比例：`16:9`（1344×756）→ `process_art.py` 中間裁成 `21:9` `art/end-fill.webp`（1200×514，39 KB）
+- Prompt：
+
+```
+Handmade layered paper-cut theatre illustration for primary school children. Cut coloured paper with subtle paper grain, thin pale paper edges, soft shadows between layers, light from the upper left. Warm, friendly, clean shapes, easy to read from the back of a classroom. No text, no letters, no logos, no brands, no people.
+
+Create a poignant but child-friendly (not scary) wide panoramic paper-cut diorama ending scene in the EXACT same handmade craft paper style and cross-section city world as the FIRST attached image, featuring the EXACT same plastic water bottle character design from the SECOND attached image (pale ice-blue paper body, dark navy #1C2F5E paper outline, vertical white highlight strip, bright orange cap on top, bright orange horizontal label with simple dark navy dot eyes and worried frowning mouth, thin dark navy arms lowered/drooping).
+Scene: Cross-section view of the same underground trapezoidal landfill pit beneath the grey city street from the first reference (with the colourful pastel residential towers and small factory visible in the background behind the street, green hill on left, teal sea on right). Instead of being empty, the dark navy-outlined trapezoidal landfill pit underground is completely stuffed and OVERFLOWING high above the street level with a big layered cut-paper mountain of tied rubbish bags (dark grey, muted blue, olive, and coral-pink paper bags plus a few crushed bottles and boxes). No vehicles, no workers, no people.
+Centre hero focus: Sitting right on top of the overflowing mound of rubbish bags near the centre of the frame, the worried bottle character (exact design from the right side of the second reference: pale ice-blue body, dark navy outline, vertical white highlight, bright orange cap, orange label with worried frowning mouth, lowered dark navy arms) sits perched on top looking worried.
+CRITICAL FRAMING FOR 21:9 CROP: This 16:9 image will be center-cropped horizontally to 21:9 (top 12% and bottom 12% will be trimmed off). Keep BOTH the ENTIRE bottle character sitting on top of the overflowing rubbish heap AND the entire packed cross-section landfill pit comfortably inside the middle 65% vertical band of the image! Leave extra daytime sky in the top 18% and extra deep brown layered paper soil beneath the pit in the bottom 18%, with no important details near any of the four edges. Fill the entire 16:9 frame edge to edge with no borders.
+```
+
+
 
