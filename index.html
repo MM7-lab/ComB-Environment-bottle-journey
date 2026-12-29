@@ -341,11 +341,13 @@ addEventListener('pointerdown', () => { try { ac ??= new AudioContext(); ac.resu
 
 // ---- 位置：每件垃圾一個位 ----
 const HX = [70, 160, 430, 530, 110, 245, 370, 490], SX = [690, 780, 870, 960, 735, 825, 915, 1000], WX = [1230, 1340, 1450, 1550, 1285, 1395, 1500];
-const SP = { battery: [330, 24], fire: [215, 20], truck: [900, 332] };
+const SP = { battery: [330, 24], fire: [215, 20], truck: [962, 332] };
 function pos(i) {
   if (SP[i.kind]) { const [x, y] = SP[i.kind]; return i.kind === 'truck' ? [x, y] : [x, hy(x) + y]; }
   const list = i.at === 'hill' ? HX : i.at === 'street' ? SX : WX, k = `${i.at}:`;
-  if (!slot[i.id]?.startsWith(k)) { const used = new Set(S.items.filter(o => o.id !== i.id).map(o => slot[o.id])); let n = 0; while (used.has(k + n)) n++; slot[i.id] = k + n; }
+  // 貨車泊喺街道右邊，後面兩個位（2、3）留空，唔好遮住垃圾
+  const busy2 = i.at === 'street' && S.items.some(o => o.kind === 'truck'), blocked = n => busy2 && (n % 8 === 2 || n % 8 === 3);
+  if (!slot[i.id]?.startsWith(k) || blocked(+slot[i.id].slice(k.length))) { const used = new Set(S.items.filter(o => o.id !== i.id).map(o => slot[o.id])); let n = 0; while (used.has(k + n) || blocked(n)) n++; slot[i.id] = k + n; }
   const n = +slot[i.id].slice(k.length), x = list[n % list.length] + 24 * Math.floor(n / list.length), low = n % list.length > 3;
   return i.at === 'hill' ? [x, hy(x) + (low ? 86 : 14)] : i.at === 'street' ? [x, low ? 392 : 336] : [x, low ? 494 : 402];
 }

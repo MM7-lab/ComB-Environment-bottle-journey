@@ -2,6 +2,7 @@
 用法（喺 repo 最外層）：pip install pillow numpy && python3 tools/process_art.py
 plate.png  21:9 背景        -> plate.webp
 items.png  4×2 洋紅底物品表 -> item-*.webp
+item-<名>.png 單件替換（洋紅底）-> 只換嗰一件
 hero.png   2×1 洋紅底樽仔   -> hero-ok.webp、hero-sad.webp
 end-*.png  21:9 結局圖      -> end-*.webp
 冇嘅檔案會跳過。"""
@@ -51,6 +52,9 @@ if im:
     for y, row in enumerate(ITEMS):
         for x, k in enumerate(row): cut(im, tuple(int(v) for v in (x * w, y * h, (x + 1) * w, (y + 1) * h)), 'item-' + k, 384)
 else: print('跳過 items')
+for k in sum(ITEMS, []):  # 單件替換：art/raw/item-<名>.png 會蓋過物品表嗰格
+    im = src('item-' + k)
+    if im: cut(im, (0, 0, im.width, im.height), 'item-' + k, 384)
 im = src('hero')
 if im:
     for x, k in enumerate(('ok', 'sad')): cut(im, (int(x * im.width / 2), 0, int((x + 1) * im.width / 2), im.height), 'hero-' + k, 512)

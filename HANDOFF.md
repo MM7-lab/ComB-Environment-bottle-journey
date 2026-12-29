@@ -130,6 +130,19 @@ end-fill: The landfill pit in cross-section, overflowing with rubbish bags up
 
 結局圖要令小學生明白後果，但唔好恐怖：唔好有受傷或者死咗嘅動物。
 
+### 單件替換：飯盒
+
+`items` 入面嘅飯盒似信封，要單獨重出一張，存做 `art/raw/item-box.png`（1:1，洋紅底）。**唔好重出成張 `items`。**
+
+```
+One single paper-cut game piece in the same style as the attached item sheet:
+an OPEN white foam clamshell takeaway lunch box, three-quarter view, hinged lid
+standing up at the back, a little leftover rice and a used sauce stain inside.
+It must clearly read as a used disposable food container, not an envelope.
+Dark navy #1C2F5E paper outline, subtle paper grain, centred with 12% margin.
+Solid flat #FF00FF magenta background, no shadow on the background, no text.
+```
+
 ## 處理圖片
 
 喺 repo 最外層行：
@@ -169,3 +182,4 @@ python3 -m http.server 8000
 | 2026-12-29 | Claude | 接好插畫位、寫好處理程式同規格；用參考圖當成品行過一次全套，遊戲正常。未有真插畫 | 等 Gemini 出 `plate` |
 | 2026-12-29 | Gemini | 用 Nano Banana 出咗第 1 張 `art/raw/plate.png`（1344×756），行咗 `tools/process_art.py` 產出 `art/plate.webp`（2048×878，67 KB），並記錄 prompt | 等 Tommy 睇圖同批准風格，未出其他圖 |
 | 2026-12-29 | Gemini | 用 `art/raw/plate.png` 做風格參考，出咗 `art/raw/items.png`（1344×756）同 `art/raw/hero.png`（1248×832），行 `tools/process_art.py` 產出 8 件 `art/item-*.webp`（各 4–6 KB）同 `art/hero-ok.webp`、`art/hero-sad.webp`（各 16 KB），全部無「留意」警告，已檢查 5 種底色邊緣無粉紅殘留；`art/*.webp` 目前合共約 142 KB | 等 Tommy 睇圖同批准，未出 5 張結局圖 |
+| 2026-12-29 | Claude | 驗收 `plate`、`items`、`hero`：位置啱、去背乾淨、放入遊戲玩到贏冇出錯。貨車改泊街道右邊，唔再遮住垃圾；處理程式加咗單件替換 | 飯盒似信封，要單獨重出；五張結局圖未出 |
