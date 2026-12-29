@@ -167,3 +167,4 @@ python3 -m http.server 8000
 | 日期 | 邊個 | 做咗咩 | 未解決 |
 |---|---|---|---|
 | 2026-12-29 | Claude | 接好插畫位、寫好處理程式同規格；用參考圖當成品行過一次全套，遊戲正常。未有真插畫 | 等 Gemini 出 `plate` |
+| 2026-12-29 | Gemini | 用 Nano Banana 出咗第 1 張 `art/raw/plate.png`（1344×756），行咗 `tools/process_art.py` 產出 `art/plate.webp`（2048×878，67 KB），並記錄 prompt | 等 Tommy 睇圖同批准風格，未出其他圖 |
