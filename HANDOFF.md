@@ -168,3 +168,4 @@ python3 -m http.server 8000
 |---|---|---|---|
 | 2026-12-29 | Claude | 接好插畫位、寫好處理程式同規格；用參考圖當成品行過一次全套，遊戲正常。未有真插畫 | 等 Gemini 出 `plate` |
 | 2026-12-29 | Gemini | 用 Nano Banana 出咗第 1 張 `art/raw/plate.png`（1344×756），行咗 `tools/process_art.py` 產出 `art/plate.webp`（2048×878，67 KB），並記錄 prompt | 等 Tommy 睇圖同批准風格，未出其他圖 |
+| 2026-12-29 | Gemini | 用 `art/raw/plate.png` 做風格參考，出咗 `art/raw/items.png`（1344×756）同 `art/raw/hero.png`（1248×832），行 `tools/process_art.py` 產出 8 件 `art/item-*.webp`（各 4–6 KB）同 `art/hero-ok.webp`、`art/hero-sad.webp`（各 16 KB），全部無「留意」警告，已檢查 5 種底色邊緣無粉紅殘留；`art/*.webp` 目前合共約 142 KB | 等 Tommy 睇圖同批准，未出 5 張結局圖 |
