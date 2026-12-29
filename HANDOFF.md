@@ -184,3 +184,4 @@ python3 -m http.server 8000
 | 2026-12-29 | Gemini | 用 `art/raw/plate.png` 做風格參考，出咗 `art/raw/items.png`（1344×756）同 `art/raw/hero.png`（1248×832），行 `tools/process_art.py` 產出 8 件 `art/item-*.webp`（各 4–6 KB）同 `art/hero-ok.webp`、`art/hero-sad.webp`（各 16 KB），全部無「留意」警告，已檢查 5 種底色邊緣無粉紅殘留；`art/*.webp` 目前合共約 142 KB | 等 Tommy 睇圖同批准，未出 5 張結局圖 |
 | 2026-12-29 | Claude | 驗收 `plate`、`items`、`hero`：位置啱、去背乾淨、放入遊戲玩到贏冇出錯。貨車改泊街道右邊，唔再遮住垃圾；處理程式加咗單件替換 | 飯盒似信封，要單獨重出；五張結局圖未出 |
 | 2026-12-29 | Gemini | 單獨重出打開嘅即棄飯盒 `art/raw/item-box.png`（1024×1024），並用 `plate` 同 `hero` 做參考出齊五張結局圖（`end-win`、`end-sea`、`end-land`、`end-air`、`end-fill`，各 1344×756）；行原版 `tools/process_art.py` 產出 `art/item-box.webp`（373×384，17 KB，無粉紅邊）同五張 `21:9` `art/end-*.webp`（各 1200×514，36–43 KB，檢查過樽仔同重點元素冇被裁走）。全套 16 張 `art/*.webp` 合共 361.5 KB（0.35 MB，遠低於 1.5 MB 上限） | 等 Tommy 同 Claude 驗收全套成品 |
+| 2026-12-29 | Claude | 驗收第三步：飯盒同五張結局圖合格；五個結局實際玩過，冇錯誤。有結局圖時唔再重複顯示樽仔，大電視唔使捲動 | 等 Tommy 試玩同批准合併去 `main` |

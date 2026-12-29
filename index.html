@@ -103,7 +103,7 @@ footer{display:grid;grid-template-columns:minmax(230px,330px) minmax(0,1fr) auto
 .how li>svg,.how span>svg{display:block;width:68px;height:64px}.how strong{display:block;font-size:19px;font-weight:800}
 .wet{background:linear-gradient(#fff 48%,#37a9b5 48%);border-radius:12px;overflow:hidden}.wx{background:var(--ink);border-radius:12px;padding:8px 0}.wx>svg{height:46px!important}
 .tag{font-weight:800;color:var(--rust);white-space:nowrap}.nav{align-items:center}.pg{margin-left:auto}
-.endpic{display:block;width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:16px;margin-bottom:16px}
+.hero.nopic{display:block}.endpic{display:block;width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:16px;margin-bottom:16px}
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:4px 0 16px}
 .nums div{background:#fff;border-radius:12px;padding:8px 12px;font-size:15px;line-height:1.35}.nums b{display:block;font-size:30px;line-height:1.1;font-weight:800}
 .fill{font-size:20px;line-height:2.1;background:#fff;border-radius:14px;padding:8px 16px;margin-bottom:8px}
@@ -140,7 +140,7 @@ footer{display:contents}
 .hero{grid-template-columns:10em minmax(0,1fr)}.hero>svg{max-height:18em}
 .how{gap:.55em;margin-bottom:1em}.how li{grid-template-columns:4em minmax(0,1fr) auto;padding:.4em 1em .4em .6em}.how li>svg,.how span>svg{width:4em;height:3.6em}.wx>svg{height:2.7em!important}.how strong{font-size:1.15em}
 .sheet .big{font-size:1.25em}.sheet .sub{font-size:1em;min-height:max(44px,2.6em)}.nums div{font-size:.9em}.nums b{font-size:2em}.fill{font-size:1.2em}.sheet small{font-size:.8em}
-.endpic{max-height:32vh}
+.hero.nopic{grid-template-columns:minmax(0,1fr)}.sheet h1{font-size:2.3em}.endpic{max-height:32vh;margin-bottom:.7em}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
@@ -468,7 +468,7 @@ const LOSE = { sea: ['大海先撐不住了', '垃圾沿着雨水渠一直流進
 function ending() {
   const o = S.over, t = S.stat, [h, p] = o.win ? [['', '守住了，但很驚險', '守得好！', '樽仔有了新結局！'][o.stars], o.stars === 3 ? '你先減少，再重用，最後才回收。垃圾少了，每一樣都變得容易。' : '五晚都沒有到達上限。想拿三粒星，試試再早一點建立習慣，或者多回收。'] : LOSE[o.bad[0]];
   tune(o.win ? [523, 659, 784, 1047] : [330, 262, 196]);
-  $('#over').hidden = false; $('#over').innerHTML = `<div class="sheet">${PIC[o.win ? 'end-win' : 'end-' + o.bad[0]] ? `<img class="endpic" alt="" src="${PIC[o.win ? 'end-win' : 'end-' + o.bad[0]]}">` : ''}<div class="hero">${hero(o.win ? 'ok' : 'sad')}<div><h1>${h}</h1>${o.win ? `<svg viewBox="0 0 130 40" width="156" role="img" aria-label="${o.stars} 粒星">${[0, 1, 2].map(k => `<path transform="translate(${20 + k * 44} 21)" d="M0 -17L5 -6L17 -5L8 3L11 15L0 8.500L-11 15L-8 3L-17 -5L-5 -6z" fill="${k < o.stars ? '#ff8a1f' : '#e6d6b4'}" stroke="#a63f00" stroke-width="2"/>`).join('')}</svg>` : ''}<p>${p}</p></div></div>
+  $('#over').hidden = false; $('#over').innerHTML = `<div class="sheet">${PIC[o.win ? 'end-win' : 'end-' + o.bad[0]] ? `<img class="endpic" alt="" src="${PIC[o.win ? 'end-win' : 'end-' + o.bad[0]]}">` : ''}<div class="hero${PIC[o.win ? 'end-win' : 'end-' + o.bad[0]] ? ' nopic' : ''}">${PIC[o.win ? 'end-win' : 'end-' + o.bad[0]] ? '' : hero(o.win ? 'ok' : 'sad')}<div><h1>${h}</h1>${o.win ? `<svg viewBox="0 0 130 40" width="156" role="img" aria-label="${o.stars} 粒星">${[0, 1, 2].map(k => `<path transform="translate(${20 + k * 44} 21)" d="M0 -17L5 -6L17 -5L8 3L11 15L0 8.500L-11 15L-8 3L-17 -5L-5 -6z" fill="${k < o.stars ? '#ff8a1f' : '#e6d6b4'}" stroke="#a63f00" stroke-width="2"/>`).join('')}</svg>` : ''}<p>${p}</p></div></div>
 <div class="nums"><div><b>${t.prevented}</b>件垃圾從來沒有出現</div><div><b>${t.recycled + t.repaired}</b>件回收或維修</div><div><b>${t.bin}</b>件進了堆填區</div><div><b>${t.fished}</b>件由海上撈起</div></div>
 <p><strong>幫樽仔改寫結局：選好之後，大聲說出原因。</strong></p>
 <div class="fill">我們選擇 <select id="f1" aria-label="選一個 R">${['減少', '重用', '維修', '替代', '回收'].map(x => `<option>${x}</option>`).join('')}</select>，膠樽就不會 <select id="f2" aria-label="避免的結局">${['流進大海', '塞滿堆填區', '留在山徑上', '變成濃煙'].map(x => `<option>${x}</option>`).join('')}</select>，因為……</div>
